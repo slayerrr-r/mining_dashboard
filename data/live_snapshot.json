@@ -1,0 +1,1255 @@
+{
+  "generated_at": "2026-07-31T18:49:43.720728+00:00",
+  "tick": 43,
+  "vehicles": [
+    {
+      "vehicle_id": "veh-001",
+      "name": "2024 Toyota Camry",
+      "plate": "DL-01-AB-1234",
+      "type": "Sedan",
+      "color": "#2F7CF6",
+      "status": "idle",
+      "status_label": "Idle",
+      "speed_kph": 24.0,
+      "fuel_pct": 27.6,
+      "engine_temp_c": 89.1,
+      "battery_v": 12.3,
+      "odometer_km": 67375.6,
+      "rpm": 890,
+      "latitude": 28.647993,
+      "longitude": 77.230479,
+      "heading_deg": 102.4,
+      "trip_id": "TRIP-001-001",
+      "ignition": true,
+      "satellite_count": 15,
+      "hdop": 1.5,
+      "trail": [
+        [
+          28.648636,
+          77.226951
+        ],
+        [
+          28.648682,
+          77.226984
+        ],
+        [
+          28.648703,
+          77.227017
+        ],
+        [
+          28.648583,
+          77.227563
+        ],
+        [
+          28.648408,
+          77.228358
+        ],
+        [
+          28.648179,
+          77.229401
+        ],
+        [
+          28.647948,
+          77.230452
+        ],
+        [
+          28.647993,
+          77.230479
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-002",
+      "name": "2023 Honda City",
+      "plate": "DL-02-CD-5678",
+      "type": "Sedan",
+      "color": "#18B4E9",
+      "status": "idle",
+      "status_label": "Idle",
+      "speed_kph": 24.2,
+      "fuel_pct": 40.7,
+      "engine_temp_c": 91.7,
+      "battery_v": 12.6,
+      "odometer_km": 65899.8,
+      "rpm": 883,
+      "latitude": 28.635847,
+      "longitude": 77.242504,
+      "heading_deg": 115.7,
+      "trip_id": "TRIP-002-002",
+      "ignition": true,
+      "satellite_count": 17,
+      "hdop": 1.3,
+      "trail": [
+        [
+          28.637942,
+          77.238341
+        ],
+        [
+          28.63794,
+          77.238308
+        ],
+        [
+          28.637466,
+          77.239295
+        ],
+        [
+          28.636883,
+          77.240507
+        ],
+        [
+          28.636438,
+          77.241431
+        ],
+        [
+          28.635885,
+          77.24258
+        ],
+        [
+          28.635873,
+          77.24255
+        ],
+        [
+          28.635847,
+          77.242504
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-003",
+      "name": "2025 Tata Nexon EV",
+      "plate": "DL-03-EF-9012",
+      "type": "SUV",
+      "color": "#25C06D",
+      "status": "in_transit",
+      "status_label": "In Transit",
+      "speed_kph": 14.6,
+      "fuel_pct": 26.2,
+      "engine_temp_c": 94.4,
+      "battery_v": 12.8,
+      "odometer_km": 38769.1,
+      "rpm": 1795,
+      "latitude": 28.610853,
+      "longitude": 77.181834,
+      "heading_deg": 81.6,
+      "trip_id": "TRIP-003-003",
+      "ignition": true,
+      "satellite_count": 13,
+      "hdop": 1.3,
+      "trail": [
+        [
+          28.610494,
+          77.179922
+        ],
+        [
+          28.610494,
+          77.179922
+        ],
+        [
+          28.610536,
+          77.180174
+        ],
+        [
+          28.610622,
+          77.180678
+        ],
+        [
+          28.61075,
+          77.181433
+        ],
+        [
+          28.610747,
+          77.181465
+        ],
+        [
+          28.610793,
+          77.181425
+        ],
+        [
+          28.610853,
+          77.181834
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-004",
+      "name": "2024 Mahindra XUV700",
+      "plate": "MH-01-GH-3456",
+      "type": "SUV",
+      "color": "#FF9F1C",
+      "status": "in_transit",
+      "status_label": "In Transit",
+      "speed_kph": 44.2,
+      "fuel_pct": 47.7,
+      "engine_temp_c": 83.9,
+      "battery_v": 12.3,
+      "odometer_km": 47373.9,
+      "rpm": 2540,
+      "latitude": 28.57716,
+      "longitude": 77.232388,
+      "heading_deg": 66.6,
+      "trip_id": "TRIP-004-004",
+      "ignition": true,
+      "satellite_count": 13,
+      "hdop": 1.3,
+      "trail": [
+        [
+          28.575033,
+          77.227546
+        ],
+        [
+          28.575337,
+          77.228245
+        ],
+        [
+          28.575742,
+          77.229175
+        ],
+        [
+          28.576246,
+          77.230334
+        ],
+        [
+          28.576294,
+          77.230348
+        ],
+        [
+          28.576281,
+          77.230356
+        ],
+        [
+          28.576671,
+          77.231257
+        ],
+        [
+          28.57716,
+          77.232388
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-005",
+      "name": "2024 Maruti Suzuki Swift",
+      "plate": "KA-01-IJ-7890",
+      "type": "Hatchback",
+      "color": "#F94144",
+      "status": "in_transit",
+      "status_label": "In Transit",
+      "speed_kph": 9.0,
+      "fuel_pct": 66.6,
+      "engine_temp_c": 72.5,
+      "battery_v": 12.9,
+      "odometer_km": 65070.7,
+      "rpm": 2696,
+      "latitude": 28.584289,
+      "longitude": 77.168149,
+      "heading_deg": 30.7,
+      "trip_id": "TRIP-005-005",
+      "ignition": true,
+      "satellite_count": 17,
+      "hdop": 1.0,
+      "trail": [
+        [
+          28.583429,
+          77.167661
+        ],
+        [
+          28.583628,
+          77.167779
+        ],
+        [
+          28.584028,
+          77.168015
+        ],
+        [
+          28.584043,
+          77.168019
+        ],
+        [
+          28.58409,
+          77.168031
+        ],
+        [
+          28.58409,
+          77.168031
+        ],
+        [
+          28.58409,
+          77.168031
+        ],
+        [
+          28.584289,
+          77.168149
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-006",
+      "name": "2024 Hyundai Creta",
+      "plate": "HR-02-KL-2468",
+      "type": "SUV",
+      "color": "#06D6A0",
+      "status": "in_transit",
+      "status_label": "In Transit",
+      "speed_kph": 72.6,
+      "fuel_pct": 81.3,
+      "engine_temp_c": 90.2,
+      "battery_v": 12.4,
+      "odometer_km": 74425.8,
+      "rpm": 3175,
+      "latitude": 28.646677,
+      "longitude": 77.236289,
+      "heading_deg": 102.7,
+      "trip_id": "TRIP-006-006",
+      "ignition": true,
+      "satellite_count": 15,
+      "hdop": 1.4,
+      "trail": [
+        [
+          28.648465,
+          77.228151
+        ],
+        [
+          28.648109,
+          77.229762
+        ],
+        [
+          28.648118,
+          77.229717
+        ],
+        [
+          28.648149,
+          77.229765
+        ],
+        [
+          28.647865,
+          77.231023
+        ],
+        [
+          28.647525,
+          77.23253
+        ],
+        [
+          28.647129,
+          77.234285
+        ],
+        [
+          28.646677,
+          77.236289
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-007",
+      "name": "2024 Kia Seltos",
+      "plate": "RJ-03-MN-3579",
+      "type": "SUV",
+      "color": "#FFD166",
+      "status": "idle",
+      "status_label": "Idle",
+      "speed_kph": 42.6,
+      "fuel_pct": 67.4,
+      "engine_temp_c": 87.7,
+      "battery_v": 12.6,
+      "odometer_km": 66845.8,
+      "rpm": 822,
+      "latitude": 28.637514,
+      "longitude": 77.239051,
+      "heading_deg": 115.4,
+      "trip_id": "TRIP-007-007",
+      "ignition": true,
+      "satellite_count": 14,
+      "hdop": 1.2,
+      "trail": [
+        [
+          28.639286,
+          77.235468
+        ],
+        [
+          28.639248,
+          77.235439
+        ],
+        [
+          28.639255,
+          77.235445
+        ],
+        [
+          28.638991,
+          77.236002
+        ],
+        [
+          28.638619,
+          77.236783
+        ],
+        [
+          28.63814,
+          77.237791
+        ],
+        [
+          28.637554,
+          77.239024
+        ],
+        [
+          28.637514,
+          77.239051
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-008",
+      "name": "2024 Tata Altroz",
+      "plate": "UP-04-OP-4680",
+      "type": "Hatchback",
+      "color": "#EF476F",
+      "status": "idle",
+      "status_label": "Idle",
+      "speed_kph": 10.3,
+      "fuel_pct": 75.0,
+      "engine_temp_c": 96.8,
+      "battery_v": 12.2,
+      "odometer_km": 72327.3,
+      "rpm": 745,
+      "latitude": 28.611009,
+      "longitude": 77.182751,
+      "heading_deg": 79.2,
+      "trip_id": "TRIP-008-008",
+      "ignition": true,
+      "satellite_count": 17,
+      "hdop": 0.8,
+      "trail": [
+        [
+          28.610166,
+          77.178383
+        ],
+        [
+          28.61013,
+          77.178417
+        ],
+        [
+          28.610291,
+          77.179259
+        ],
+        [
+          28.610499,
+          77.180351
+        ],
+        [
+          28.610755,
+          77.181694
+        ],
+        [
+          28.610951,
+          77.182717
+        ],
+        [
+          28.610964,
+          77.182756
+        ],
+        [
+          28.611009,
+          77.182751
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-009",
+      "name": "2024 Toyota Fortuner",
+      "plate": "PB-05-QR-5791",
+      "type": "SUV",
+      "color": "#118AB2",
+      "status": "in_transit",
+      "status_label": "In Transit",
+      "speed_kph": 26.6,
+      "fuel_pct": 51.1,
+      "engine_temp_c": 91.3,
+      "battery_v": 12.9,
+      "odometer_km": 33327.5,
+      "rpm": 2327,
+      "latitude": 28.576398,
+      "longitude": 77.230803,
+      "heading_deg": 66.2,
+      "trip_id": "TRIP-009-009",
+      "ignition": true,
+      "satellite_count": 12,
+      "hdop": 1.3,
+      "trail": [
+        [
+          28.574287,
+          77.226
+        ],
+        [
+          28.574693,
+          77.226919
+        ],
+        [
+          28.575133,
+          77.227918
+        ],
+        [
+          28.575675,
+          77.229146
+        ],
+        [
+          28.576087,
+          77.230082
+        ],
+        [
+          28.57609,
+          77.230077
+        ],
+        [
+          28.576098,
+          77.230126
+        ],
+        [
+          28.576398,
+          77.230803
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-010",
+      "name": "2024 Honda Amaze",
+      "plate": "DL-06-ST-6802",
+      "type": "Sedan",
+      "color": "#8338EC",
+      "status": "maintenance",
+      "status_label": "Maintenance",
+      "speed_kph": 0.0,
+      "fuel_pct": 50.3,
+      "engine_temp_c": 66.4,
+      "battery_v": 13.0,
+      "odometer_km": 49832.3,
+      "rpm": 0,
+      "latitude": 28.584132,
+      "longitude": 77.167939,
+      "heading_deg": 31.4,
+      "trip_id": "TRIP-010-010",
+      "ignition": false,
+      "satellite_count": 11,
+      "hdop": 1.4,
+      "trail": [
+        [
+          28.583536,
+          77.167549
+        ],
+        [
+          28.583536,
+          77.167549
+        ],
+        [
+          28.583734,
+          77.16767
+        ],
+        [
+          28.584131,
+          77.167913
+        ],
+        [
+          28.584175,
+          77.167893
+        ],
+        [
+          28.584132,
+          77.167939
+        ],
+        [
+          28.584132,
+          77.167939
+        ],
+        [
+          28.584132,
+          77.167939
+        ]
+      ],
+      "alerts": [
+        {
+          "timestamp": "2026-07-31T18:49:43.720728+00:00",
+          "vehicle_id": "veh-010",
+          "vehicle_name": "2024 Honda Amaze",
+          "severity": "info",
+          "message": "Vehicle flagged for maintenance check"
+        }
+      ]
+    },
+    {
+      "vehicle_id": "veh-011",
+      "name": "2024 Maruti Ertiga",
+      "plate": "DL-07-UV-7913",
+      "type": "MPV",
+      "color": "#FF9F1C",
+      "status": "in_transit",
+      "status_label": "In Transit",
+      "speed_kph": 9.0,
+      "fuel_pct": 53.1,
+      "engine_temp_c": 89.7,
+      "battery_v": 12.2,
+      "odometer_km": 86122.2,
+      "rpm": 2333,
+      "latitude": 28.648225,
+      "longitude": 77.229169,
+      "heading_deg": 102.4,
+      "trip_id": "TRIP-011-011",
+      "ignition": true,
+      "satellite_count": 10,
+      "hdop": 1.7,
+      "trail": [
+        [
+          28.649127,
+          77.225123
+        ],
+        [
+          28.648845,
+          77.2264
+        ],
+        [
+          28.648509,
+          77.227926
+        ],
+        [
+          28.64852,
+          77.227944
+        ],
+        [
+          28.648485,
+          77.227987
+        ],
+        [
+          28.64828,
+          77.22892
+        ],
+        [
+          28.64828,
+          77.22892
+        ],
+        [
+          28.648225,
+          77.229169
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-012",
+      "name": "2024 Mahindra Scorpio",
+      "plate": "MH-08-WX-8024",
+      "type": "SUV",
+      "color": "#25C06D",
+      "status": "in_transit",
+      "status_label": "In Transit",
+      "speed_kph": 46.6,
+      "fuel_pct": 73.8,
+      "engine_temp_c": 89.5,
+      "battery_v": 12.8,
+      "odometer_km": 35394.1,
+      "rpm": 3216,
+      "latitude": 28.63471,
+      "longitude": 77.245031,
+      "heading_deg": 115.8,
+      "trip_id": "TRIP-012-012",
+      "ignition": true,
+      "satellite_count": 13,
+      "hdop": 1.5,
+      "trail": [
+        [
+          28.637177,
+          77.239865
+        ],
+        [
+          28.636557,
+          77.24116
+        ],
+        [
+          28.636578,
+          77.241199
+        ],
+        [
+          28.636555,
+          77.241217
+        ],
+        [
+          28.636071,
+          77.242217
+        ],
+        [
+          28.635726,
+          77.24293
+        ],
+        [
+          28.635273,
+          77.243868
+        ],
+        [
+          28.63471,
+          77.245031
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-013",
+      "name": "2024 Tata Tigor",
+      "plate": "UP-09-YZ-9135",
+      "type": "Sedan",
+      "color": "#38BDF8",
+      "status": "idle",
+      "status_label": "Idle",
+      "speed_kph": 28.2,
+      "fuel_pct": 37.5,
+      "engine_temp_c": 94.9,
+      "battery_v": 12.9,
+      "odometer_km": 35749.9,
+      "rpm": 790,
+      "latitude": 28.609457,
+      "longitude": 77.174018,
+      "heading_deg": 80.2,
+      "trip_id": "TRIP-013-013",
+      "ignition": true,
+      "satellite_count": 11,
+      "hdop": 1.5,
+      "trail": [
+        [
+          28.608725,
+          77.169952
+        ],
+        [
+          28.608727,
+          77.169932
+        ],
+        [
+          28.608763,
+          77.169914
+        ],
+        [
+          28.608899,
+          77.170708
+        ],
+        [
+          28.609079,
+          77.171754
+        ],
+        [
+          28.609288,
+          77.172966
+        ],
+        [
+          28.609467,
+          77.174007
+        ],
+        [
+          28.609457,
+          77.174018
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-014",
+      "name": "2024 Hyundai Venue",
+      "plate": "HR-10-AB-0246",
+      "type": "SUV",
+      "color": "#F97316",
+      "status": "idle",
+      "status_label": "Idle",
+      "speed_kph": 31.6,
+      "fuel_pct": 85.1,
+      "engine_temp_c": 88.7,
+      "battery_v": 12.9,
+      "odometer_km": 49479.6,
+      "rpm": 706,
+      "latitude": 28.572813,
+      "longitude": 77.222597,
+      "heading_deg": 66.5,
+      "trip_id": "TRIP-014-014",
+      "ignition": true,
+      "satellite_count": 7,
+      "hdop": 1.3,
+      "trail": [
+        [
+          28.570561,
+          77.217352
+        ],
+        [
+          28.570572,
+          77.217316
+        ],
+        [
+          28.571112,
+          77.218556
+        ],
+        [
+          28.571753,
+          77.220026
+        ],
+        [
+          28.572265,
+          77.221202
+        ],
+        [
+          28.572851,
+          77.222548
+        ],
+        [
+          28.57285,
+          77.222593
+        ],
+        [
+          28.572813,
+          77.222597
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-015",
+      "name": "2024 Kia Sonet",
+      "plate": "RJ-11-CD-1357",
+      "type": "SUV",
+      "color": "#22C55E",
+      "status": "maintenance",
+      "status_label": "Maintenance",
+      "speed_kph": 0.0,
+      "fuel_pct": 32.1,
+      "engine_temp_c": 74.1,
+      "battery_v": 12.8,
+      "odometer_km": 84811.0,
+      "rpm": 0,
+      "latitude": 28.583963,
+      "longitude": 77.168065,
+      "heading_deg": 30.3,
+      "trip_id": "TRIP-015-015",
+      "ignition": false,
+      "satellite_count": 17,
+      "hdop": 1.2,
+      "trail": [
+        [
+          28.583392,
+          77.167704
+        ],
+        [
+          28.583392,
+          77.167704
+        ],
+        [
+          28.583392,
+          77.167704
+        ],
+        [
+          28.583592,
+          77.167821
+        ],
+        [
+          28.583993,
+          77.168055
+        ],
+        [
+          28.583971,
+          77.168068
+        ],
+        [
+          28.583963,
+          77.168065
+        ],
+        [
+          28.583963,
+          77.168065
+        ]
+      ],
+      "alerts": [
+        {
+          "timestamp": "2026-07-31T18:49:43.720728+00:00",
+          "vehicle_id": "veh-015",
+          "vehicle_name": "2024 Kia Sonet",
+          "severity": "info",
+          "message": "Vehicle flagged for maintenance check"
+        }
+      ]
+    },
+    {
+      "vehicle_id": "veh-016",
+      "name": "2024 Ford Endeavour",
+      "plate": "DL-12-EF-2468",
+      "type": "SUV",
+      "color": "#3B82F6",
+      "status": "in_transit",
+      "status_label": "In Transit",
+      "speed_kph": 25.4,
+      "fuel_pct": 42.9,
+      "engine_temp_c": 93.0,
+      "battery_v": 12.9,
+      "odometer_km": 29494.5,
+      "rpm": 2171,
+      "latitude": 28.647126,
+      "longitude": 77.23388,
+      "heading_deg": 101.6,
+      "trip_id": "TRIP-016-016",
+      "ignition": true,
+      "satellite_count": 13,
+      "hdop": 1.2,
+      "trail": [
+        [
+          28.648329,
+          77.228516
+        ],
+        [
+          28.64805,
+          77.229811
+        ],
+        [
+          28.647813,
+          77.230911
+        ],
+        [
+          28.647522,
+          77.232261
+        ],
+        [
+          28.647512,
+          77.232241
+        ],
+        [
+          28.64747,
+          77.232202
+        ],
+        [
+          28.64727,
+          77.233175
+        ],
+        [
+          28.647126,
+          77.23388
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-017",
+      "name": "2024 Skoda Slavia",
+      "plate": "UP-13-GH-3579",
+      "type": "Sedan",
+      "color": "#A855F7",
+      "status": "in_transit",
+      "status_label": "In Transit",
+      "speed_kph": 42.0,
+      "fuel_pct": 49.8,
+      "engine_temp_c": 92.4,
+      "battery_v": 12.9,
+      "odometer_km": 32101.7,
+      "rpm": 2601,
+      "latitude": 28.637235,
+      "longitude": 77.239751,
+      "heading_deg": 115.6,
+      "trip_id": "TRIP-017-017",
+      "ignition": true,
+      "satellite_count": 17,
+      "hdop": 0.8,
+      "trail": [
+        [
+          28.639634,
+          77.234882
+        ],
+        [
+          28.639099,
+          77.235986
+        ],
+        [
+          28.638468,
+          77.237287
+        ],
+        [
+          28.638449,
+          77.237322
+        ],
+        [
+          28.638422,
+          77.237276
+        ],
+        [
+          28.638135,
+          77.237876
+        ],
+        [
+          28.637739,
+          77.238701
+        ],
+        [
+          28.637235,
+          77.239751
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-018",
+      "name": "2024 Nissan Magnite",
+      "plate": "KA-14-IJ-4680",
+      "type": "SUV",
+      "color": "#10B981",
+      "status": "in_transit",
+      "status_label": "In Transit",
+      "speed_kph": 32.6,
+      "fuel_pct": 66.1,
+      "engine_temp_c": 101.0,
+      "battery_v": 12.3,
+      "odometer_km": 76268.9,
+      "rpm": 2575,
+      "latitude": 28.610552,
+      "longitude": 77.184188,
+      "heading_deg": 128.5,
+      "trip_id": "TRIP-018-018",
+      "ignition": true,
+      "satellite_count": 17,
+      "hdop": 1.6,
+      "trail": [
+        [
+          28.610234,
+          77.178796
+        ],
+        [
+          28.610523,
+          77.180367
+        ],
+        [
+          28.610514,
+          77.180325
+        ],
+        [
+          28.610469,
+          77.18036
+        ],
+        [
+          28.610717,
+          77.181595
+        ],
+        [
+          28.610901,
+          77.18251
+        ],
+        [
+          28.6111,
+          77.1835
+        ],
+        [
+          28.610552,
+          77.184188
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-019",
+      "name": "2024 Renault Kiger",
+      "plate": "PB-15-KL-5791",
+      "type": "SUV",
+      "color": "#E11D48",
+      "status": "idle",
+      "status_label": "Idle",
+      "speed_kph": 35.3,
+      "fuel_pct": 72.2,
+      "engine_temp_c": 93.0,
+      "battery_v": 12.9,
+      "odometer_km": 31747.1,
+      "rpm": 816,
+      "latitude": 28.57445,
+      "longitude": 77.226127,
+      "heading_deg": 66.5,
+      "trip_id": "TRIP-019-019",
+      "ignition": true,
+      "satellite_count": 8,
+      "hdop": 0.9,
+      "trail": [
+        [
+          28.572748,
+          77.222389
+        ],
+        [
+          28.572796,
+          77.222419
+        ],
+        [
+          28.572802,
+          77.222373
+        ],
+        [
+          28.573054,
+          77.222955
+        ],
+        [
+          28.573407,
+          77.223767
+        ],
+        [
+          28.573859,
+          77.224809
+        ],
+        [
+          28.574411,
+          77.226081
+        ],
+        [
+          28.57445,
+          77.226127
+        ]
+      ],
+      "alerts": []
+    },
+    {
+      "vehicle_id": "veh-020",
+      "name": "2024 MG Hector",
+      "plate": "DL-16-MN-6802",
+      "type": "SUV",
+      "color": "#14B8A6",
+      "status": "idle",
+      "status_label": "Idle",
+      "speed_kph": 1.0,
+      "fuel_pct": 57.0,
+      "engine_temp_c": 72.5,
+      "battery_v": 12.8,
+      "odometer_km": 85257.2,
+      "rpm": 878,
+      "latitude": 28.583844,
+      "longitude": 77.167992,
+      "heading_deg": 30.4,
+      "trip_id": "TRIP-020-020",
+      "ignition": true,
+      "satellite_count": 10,
+      "hdop": 1.5,
+      "trail": [
+        [
+          28.583221,
+          77.167601
+        ],
+        [
+          28.583252,
+          77.167609
+        ],
+        [
+          28.583252,
+          77.167609
+        ],
+        [
+          28.583252,
+          77.167609
+        ],
+        [
+          28.583453,
+          77.167726
+        ],
+        [
+          28.583853,
+          77.167961
+        ],
+        [
+          28.583878,
+          77.167949
+        ],
+        [
+          28.583844,
+          77.167992
+        ]
+      ],
+      "alerts": []
+    }
+  ],
+  "alerts": [
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-001",
+      "vehicle_name": "2024 Toyota Camry",
+      "severity": "info",
+      "message": "Status changed from In Transit to Idle"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-003",
+      "vehicle_name": "2025 Tata Nexon EV",
+      "severity": "info",
+      "message": "Status changed from Idle to In Transit"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-003",
+      "vehicle_name": "2025 Tata Nexon EV",
+      "severity": "info",
+      "message": "GPS jitter detected"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-005",
+      "vehicle_name": "2024 Maruti Suzuki Swift",
+      "severity": "info",
+      "message": "Status changed from Maintenance to In Transit"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-007",
+      "vehicle_name": "2024 Kia Seltos",
+      "severity": "info",
+      "message": "Status changed from In Transit to Idle"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-009",
+      "vehicle_name": "2024 Toyota Fortuner",
+      "severity": "info",
+      "message": "Status changed from Idle to In Transit"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-010",
+      "vehicle_name": "2024 Honda Amaze",
+      "severity": "info",
+      "message": "Vehicle flagged for maintenance check"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-011",
+      "vehicle_name": "2024 Maruti Ertiga",
+      "severity": "info",
+      "message": "Status changed from Maintenance to In Transit"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-011",
+      "vehicle_name": "2024 Maruti Ertiga",
+      "severity": "info",
+      "message": "GPS jitter detected"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-013",
+      "vehicle_name": "2024 Tata Tigor",
+      "severity": "info",
+      "message": "Status changed from In Transit to Idle"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-015",
+      "vehicle_name": "2024 Kia Sonet",
+      "severity": "info",
+      "message": "Vehicle flagged for maintenance check"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-015",
+      "vehicle_name": "2024 Kia Sonet",
+      "severity": "info",
+      "message": "Status changed from Idle to Maintenance"
+    },
+    {
+      "timestamp": "2026-07-31T18:49:43.720728+00:00",
+      "vehicle_id": "veh-019",
+      "vehicle_name": "2024 Renault Kiger",
+      "severity": "info",
+      "message": "Status changed from In Transit to Idle"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+streamlit>=1.36
+streamlit-autorefresh>=1.0.1
+streamlit-folium>=0.23
+folium>=0.17
+pandas>=2.2
